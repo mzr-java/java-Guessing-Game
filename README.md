@@ -1,6 +1,6 @@
 # java-Guessing-Game
 java Final Project - Number Guessing Game
-**课程：** Java 程序设计期末项目
+**课程：** Java 期末项目设计
 **作者：** [멍조우루이]
 **学号：** [23217745]
 
@@ -52,3 +52,6 @@ java Final Project - Number Guessing Game
 
 ## 8. 源代码及注释
 请查阅本仓库的 `src` 文件夹，所有 `.java` 文件均包含了详细的注释，明确标注了[AI]部分。
+
+## 9.其他补充附件
+https://youtu.be/7QgacM-jfPM
